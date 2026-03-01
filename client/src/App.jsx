@@ -14,7 +14,7 @@ function App() {
   const fetchRates = async () => {
     try {
       setLoading(true);
-      const res = await axios.get("http://localhost:5000/rates");
+      const res = await axios.get(`${import.meta.env.VITE_API_URL}/rates`);
 
       setRates(res.data.rates);
       setLastUpdated(res.data.lastUpdated);

@@ -139,7 +139,7 @@ Step 3:
 npm start
 
 Frontend runs on:
-http://localhost:3000
+http://localhost:5173
 
 ---
 
